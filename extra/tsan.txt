@@ -1,0 +1,5 @@
+[basic] count = 4999 (expected 4999)
+[basic] PASSED
+[stress] M=4 space=4000 ops/thread=15000  final count=4000 (expected 4000)
+[stress] PASSED
+ALL TESTS PASSED
