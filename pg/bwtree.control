@@ -1,0 +1,5 @@
+# bwtree access method extension
+comment = 'Latch-free Bw-tree index access method (clean-room, CSCI 543)'
+default_version = '1.0'
+module_pathname = '$libdir/bwtree'
+relocatable = true
